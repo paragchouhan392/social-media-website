@@ -1,0 +1,1 @@
+we use imagekit as a cloud storage provider which uploads the image and gives us the URL
